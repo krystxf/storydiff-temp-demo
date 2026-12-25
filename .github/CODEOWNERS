@@ -1,3 +1,94 @@
-# Who approves the look of what. The second account does not exist.
-src/Button* @krystxf
-src/Badge* @storydiff-nobody-0000
+# comment
+
+   # indented comment
+* @krystxf
+*.ts @krystxf
+/a/ @krystxf
+a/ @krystxf
+a/b @krystxf
+a/** @krystxf
+**/a @krystxf
+a/**/b @krystxf
+a/***/b @krystxf
+a/*/b @krystxf
+/[ab] @krystxf
+a[1] @krystxf
+src/[id]/ @krystxf
+src/\[id\]/ @krystxf
+\[id\]/ @krystxf
+\[id\] @krystxf
+!a @krystxf
+!a/b @krystxf
+! @krystxf
+/ @krystxf
+./a @krystxf
+a/../b @krystxf
+a//b @krystxf
+// @krystxf
+my\ dir/ @krystxf
+a\b @krystxf
+a\\b @krystxf
+\#a @krystxf
+a#b @krystxf
+a?b @krystxf
+{a,b} @krystxf
+a+(b) @krystxf
+a @krystxf # inline
+a @krystxf#inline
+a @krystxf, @krystxf
+a @krystxf,@krystxf
+a krystxf
+a @
+a @@krystxf
+a @krystxf/
+a @krystxf/team
+a @krystxf/team/x
+a @first.last
+a @foo_bar
+a -
+a me@example.com
+a me@localhost
+a <me@example.com>
+a @storydiff-nobody-0000
+a @storydiff-nobody-0000 @krystxf
+a krystxf @krystxf
+no-owner
+no-owner # comment
+a	@krystxf
+a @krystxf 
+a  @krystxf   @krystxf
+"a b" @krystxf
+^a @krystxf
+a$ @krystxf
+~a @krystxf
+a:b @krystxf
+a|b @krystxf
+a%20b @krystxf
+é/ @krystxf
+a b @krystxf
+a @krystxf 
+*** @krystxf
+**** @krystxf
+a** @krystxf
+**a @krystxf
+**/ @krystxf
+/** @krystxf
+/**/ @krystxf
+a/. @krystxf
+.. @krystxf
+a\ @krystxf
+a\
+[a @krystxf
+a] @krystxf
+a/\! @krystxf
+\!a @krystxf
+a\* @krystxf
+a\? @krystxf
+[Section] @krystxf
+[Section][2] @krystxf
+^[Section]
+@krystxf
+a @KRYSTXF
+a @krystxf-
+a @-krystxf
+a @krys--txf
