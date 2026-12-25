@@ -4,7 +4,7 @@
   --text: #2b2118;
   --muted: #7a6a5c;
   --line: #e4dacd;
-  --accent: #8a4b24;
+  --accent: #1f6f5c;
   --on-accent: #ffffff;
   --fresh: #dcefdc;
   --fresh-text: #205c2a;
@@ -34,7 +34,7 @@ body {
   border-radius: 6px;
   color: var(--on-accent);
   font: bold 15px Arial, Helvetica, sans-serif;
-  padding: 10px 18px;
+  padding: 12px 22px;
 }
 
 .button.quiet {
@@ -89,7 +89,7 @@ body {
   border-bottom: 1px solid var(--line);
   display: flex;
   justify-content: space-between;
-  padding: 14px 0;
+  padding: 16px 0;
 }
 
 .form {
@@ -100,6 +100,6 @@ body {
 }
 
 .form-error {
-  color: #d08080;
+  color: #c03030;
   margin: 0;
 }
