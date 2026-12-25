@@ -46,7 +46,7 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
         if: github.event_name == 'pull_request' # a review needs nothing of yours
-      - uses: krystxf/storydiff@6a258945f258900a8ee80e39c0a73f199208b5c5 # storydiff #280, before v3
+      - uses: krystxf/storydiff@try/review-flow # the next version, before v3
         with:
           attachment-token: ${{ secrets.STORYDIFF_ATTACHMENT_TOKEN }}
           build-command: pnpm build-storybook
