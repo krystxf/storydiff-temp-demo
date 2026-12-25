@@ -10,3 +10,5 @@ changes in a pull request. It holds a tiny coffee shop Storybook and one workflo
 4. You post the comment that the report makes. The `storydiff` check follows it.
 
 The shop opens at eight.
+
+It closes at six.
