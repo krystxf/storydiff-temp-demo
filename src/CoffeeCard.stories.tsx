@@ -10,4 +10,4 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Default: Story = {};
-export const Fresh: Story = { args: { isFresh: true } };
+export const JustRoasted: Story = { args: { isFresh: true } };
