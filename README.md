@@ -8,3 +8,5 @@ changes in a pull request. It holds a tiny coffee shop Storybook and one workflo
 2. storydiff takes screenshots of every story, before and after, and comments what changed.
 3. You open the report from that comment, approve or reject each story, and press **Submit review**.
 4. You post the comment that the report makes. The `storydiff` check follows it.
+
+The shop opens at eight.
