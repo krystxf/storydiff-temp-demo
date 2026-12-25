@@ -40,7 +40,7 @@ body {
 .button.quiet {
   background: transparent;
   box-shadow: inset 0 0 0 2px var(--accent);
-  color: var(--text);
+  color: var(--accent);
 }
 
 .badge {
