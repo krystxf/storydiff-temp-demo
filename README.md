@@ -10,3 +10,4 @@ changes in a pull request. It holds a tiny coffee shop Storybook and one workflo
 4. You post the comment that the report makes. The `storydiff` check follows it.
 
 Odd stories live in src/Odd.stories.tsx.
+They misbehave on purpose.
