@@ -1,9 +1,6 @@
-# Owners of the shop. This is a comment line: src/Button* @storydiff-nobody-0000
-*                      @krystxf
-
-/src/*.stories.tsx     @krystxf @storydiff-nobody-0000   # two owners on one line
-src/Badge*             @storydiff-nobody-0000
-/src/Badge*            @krystxf                          # overrides the line before
-/src/Coffee*                                             # nobody owns the card
-checkout/              @storydiff-nobody-0000
-**/legacy/**           @krystxf
+# Teams, an email address, and a line with a mistake. None of these accounts exist but the first.
+/src/Button*           @storydiff-nobody-0000
+/src/Badge*            @storydiff-nobody-org-0000/designers
+/src/Coffee*           @krystxf @storydiff-nobody-0000 @storydiff-nobody-org-0000/designers
+/src/checkout/         nobody@storydiff.invalid
+/src/checkout/legacy/  krystxf
