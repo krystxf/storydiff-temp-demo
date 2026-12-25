@@ -1,0 +1,21 @@
+{
+  "name": "storydiff-temp-demo",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@12.30.1",
+  "scripts": {
+    "storybook": "storybook dev -p 6100",
+    "build-storybook": "storybook build"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@storybook/react-vite": "^11.1.0",
+    "@types/react": "^19.3.4",
+    "storybook": "^11.1.0",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
