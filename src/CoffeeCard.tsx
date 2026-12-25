@@ -13,4 +13,4 @@ export const CoffeeCard = ({ name, notes, price, isFresh = false }: CoffeeCardPr
       <Button>Add to cart</Button>
     </footer>
   </article>
-);
+
