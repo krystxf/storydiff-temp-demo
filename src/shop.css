@@ -56,13 +56,13 @@ body {
 .card {
   background: var(--card);
   border: 1px solid var(--line);
-  border-radius: 10px;
-  padding: 20px;
-  width: 280px;
+  border-radius: 18px;
+  padding: 28px;
+  width: 320px;
 }
 
 .card h3 {
-  font-size: 18px;
+  font-size: 24px;
   margin: 10px 0 4px;
 }
 
