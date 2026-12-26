@@ -6,4 +6,4 @@ export default meta;
 type Story = StoryObj<typeof meta>;
 
 export const Primary: Story = {};
-export const Quiet: Story = { args: { quiet: true, children: 'Details' } };
+export const Busy: Story = { args: { disabled: true, children: 'Adding…' } };
