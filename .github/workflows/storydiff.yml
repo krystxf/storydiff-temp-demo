@@ -48,5 +48,6 @@ jobs:
         if: github.event_name == 'pull_request' # a review needs nothing of yours
       - uses: krystxf/storydiff@main # the next version, before v3
         with:
-          build-command: pnpm build-storybook
-          ignore-story-names: "All Variants" # optional; comma-separated, case-insensitive
+          args: >- # options of the storydiff CLI
+            --build-command "pnpm build-storybook"
+            --base-install "pnpm install --frozen-lockfile"
