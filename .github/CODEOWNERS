@@ -1,0 +1,9 @@
+# Owners of the shop. This is a comment line: src/Button* @storydiff-nobody-0000
+*                      @krystxf
+
+/src/*.stories.tsx     @krystxf @storydiff-nobody-0000   # two owners on one line
+src/Badge*             @storydiff-nobody-0000
+/src/Badge*            @krystxf                          # overrides the line before
+/src/Coffee*                                             # nobody owns the card
+checkout/              @storydiff-nobody-0000
+**/legacy/**           @krystxf
